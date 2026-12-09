@@ -74,6 +74,7 @@
       <nav class="desktop-nav" aria-label="Navigasi utama">
         <a href="#tentang" data-nav="tentang">Profil</a>
         <a href="#produk" data-nav="produk">Produk</a>
+        <a href="#afiliasi" data-nav="afiliasi">Afiliasi</a>
         <a href="#nilai" data-nav="nilai">Nilai</a>
         <a href="#arah" data-nav="arah">Visi</a>
         <a href="#kontak" data-nav="kontak">Kontak</a>
@@ -96,9 +97,10 @@
       <nav class="mobile-nav" aria-label="Navigasi seluler">
         <a href="#tentang"><span>01</span>Profil</a>
         <a href="#produk"><span>02</span>Produk</a>
-        <a href="#nilai"><span>03</span>Nilai</a>
-        <a href="#arah"><span>04</span>Visi &amp; Misi</a>
-        <a href="#kontak"><span>05</span>Kontak</a>
+        <a href="#afiliasi"><span>03</span>Afiliasi</a>
+        <a href="#nilai"><span>04</span>Nilai</a>
+        <a href="#arah"><span>05</span>Visi &amp; Misi</a>
+        <a href="#kontak"><span>06</span>Kontak</a>
       </nav>
       <div class="mobile-menu-foot">
         <a href="mailto:ptpurnakaryaabadi@gmail.com">ptpurnakaryaabadi@gmail.com</a>
@@ -151,14 +153,6 @@
         </div>
 
         <div class="hero-visual">
-          <svg class="hero-cube-line" viewBox="0 0 600 660" fill="none" aria-hidden="true">
-            <path d="M300 40 560 180 300 320 40 180 300 40Z" stroke="currentColor" stroke-width="1"/>
-            <path d="M40 180v300l260 140V320L40 180Z" stroke="currentColor" stroke-width="1"/>
-            <path d="M560 180v300L300 620V320l260-140Z" stroke="currentColor" stroke-width="1"/>
-            <path d="M300 40v580M40 180l520 300M560 180 40 480" stroke="currentColor" stroke-width=".6" stroke-dasharray="3 7" opacity=".5"/>
-            <circle cx="300" cy="320" r="4" fill="#E11D26"/>
-          </svg>
-
           <figure class="portrait">
             <div class="portrait-frame">
               <img src="assets/ceo-interim.jpg" width="864" height="1152" alt="Direktur Utama PT Purna Karya Abadi" fetchpriority="high">
@@ -257,106 +251,11 @@
       </div>
     </section>
 
-    <!-- CUBE / MARK -->
-    <section class="section section-cube" id="filosofi">
-      <div class="container">
-        <div class="section-top section-top-light reveal">
-          <span class="section-label light"><span>02</span>Tanda kami</span>
-          <span class="section-meta">Satu tanda<br>Tiga sisi teknis</span>
-        </div>
-
-        <div class="cube-layout">
-          <div class="cube-stage reveal" id="cubeStage">
-            <div class="cube-grid" aria-hidden="true"></div>
-            <span class="cube-corner cube-corner-tl" aria-hidden="true">A / 01</span>
-            <span class="cube-corner cube-corner-br" aria-hidden="true">FIG. 03</span>
-
-            <svg class="cube-svg" id="cubeSvg" viewBox="0 0 800 820" fill="none" aria-hidden="true">
-              <defs>
-                <linearGradient id="faceTop" x1="180" y1="110" x2="640" y2="350" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#FF3038"/>
-                  <stop offset="1" stop-color="#B51018"/>
-                </linearGradient>
-                <linearGradient id="faceRight" x1="430" y1="330" x2="720" y2="690" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#C8151E"/>
-                  <stop offset="1" stop-color="#7E0B10"/>
-                </linearGradient>
-                <linearGradient id="faceLeft" x1="180" y1="360" x2="420" y2="720" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#252525"/>
-                  <stop offset="1" stop-color="#0E0E0E"/>
-                </linearGradient>
-              </defs>
-
-              <g class="cube-ghost" stroke="rgba(255,255,255,.22)" stroke-width="1" stroke-dasharray="4 8">
-                <path d="M400 40v70M110 205h70M690 205h-70M400 760v50M110 590v70M690 590v70"/>
-                <path d="M40 120h30M40 120v30M760 120h-30M760 120v30M40 730h30M40 730v-30M760 730h-30M760 730v-30"/>
-              </g>
-
-              <g class="cube-face is-active" data-face="supply">
-                <polygon points="400,100 690,245 400,390 110,245" fill="url(#faceTop)"/>
-                <polygon points="400,100 690,245 400,390 110,245" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/>
-                <circle cx="400" cy="245" r="5" fill="#fff"/>
-              </g>
-              <g class="cube-face" data-face="electrical">
-                <polygon points="110,245 400,390 400,745 110,600" fill="url(#faceLeft)"/>
-                <polygon points="110,245 400,390 400,745 110,600" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1.2"/>
-                <circle cx="255" cy="495" r="5" fill="#E11D26"/>
-              </g>
-              <g class="cube-face" data-face="technical">
-                <polygon points="690,245 400,390 400,745 690,600" fill="url(#faceRight)"/>
-                <polygon points="690,245 400,390 400,745 690,600" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="1.2"/>
-                <circle cx="545" cy="495" r="5" fill="#fff"/>
-              </g>
-
-              <path d="M400 100 690 245 400 390 110 245 400 100Z" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
-              <path d="M110 245v355l290 145 290-145V245" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/>
-            </svg>
-
-            <div class="cube-caption">
-              <span>FIG. 01</span>
-              <span>Satu tanda. Tiga sisi teknis.</span>
-            </div>
-          </div>
-
-          <div class="cube-copy">
-            <p class="eyebrow eyebrow-red reveal"><span class="eyebrow-mark" aria-hidden="true"></span>Filosofi tanda</p>
-            <h2 class="display display-light reveal">Kubus bukan sekadar bentuk. <span>Ia cara kami bekerja.</span></h2>
-            <p class="cube-intro reveal">Tiga sisi teknis yang tidak bisa berdiri sendiri. Pasokan tanpa integrasi hanya barang. Instalasi tanpa dukungan hanya alat. Layanan tanpa pasokan yang tepat hanya janji. Di bawah ketiganya, General Services menjadi fondasi non-teknis — termasuk layanan umum dan pengadaan melalui PaDi UMKM — yang menjaga solusi tetap berdiri di lapangan.</p>
-
-            <div class="cube-tabs reveal" role="tablist" aria-label="Tiga sisi teknis Purna Karya Abadi">
-              <button class="cube-tab" id="tab-supply" type="button" role="tab" aria-selected="true" aria-controls="cubeReadout" data-face="supply">
-                <span class="tab-no">01</span>
-                <span class="tab-name"><b>Material supply</b><small>Material yang tepat, waktu yang tepat</small></span>
-                <svg class="tab-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10"/></svg>
-              </button>
-              <button class="cube-tab" id="tab-electrical" type="button" role="tab" aria-selected="false" aria-controls="cubeReadout" data-face="electrical" tabindex="-1">
-                <span class="tab-no">02</span>
-                <span class="tab-name"><b>Electrical &amp; instrumentation specialist</b><small>Sistem yang terpasang benar</small></span>
-                <svg class="tab-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10"/></svg>
-              </button>
-              <button class="cube-tab" id="tab-technical" type="button" role="tab" aria-selected="false" aria-controls="cubeReadout" data-face="technical" tabindex="-1">
-                <span class="tab-no">03</span>
-                <span class="tab-name"><b>Technical services</b><small>Dukungan setelah alat bekerja</small></span>
-                <svg class="tab-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10"/></svg>
-              </button>
-            </div>
-
-            <div class="cube-readout reveal" id="cubeReadout" role="tabpanel" aria-labelledby="tab-supply" aria-live="polite">
-              <span class="readout-kicker" id="readoutKicker">Sisi 01 — Material supply</span>
-              <p id="readoutText">Material, komponen, dan peralatan yang tepat spesifikasi — dikoordinasikan agar tiba saat dibutuhkan, bukan saat sudah terlambat.</p>
-            </div>
-
-            <p class="cube-close reveal">Tiga sisi teknis. Satu fondasi.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- SERVICES -->
     <section class="section services" id="produk">
       <div class="container">
         <div class="section-top reveal">
-          <span class="section-label"><span>03</span>Produk</span>
+          <span class="section-label"><span>02</span>Produk</span>
           <span class="section-meta">Supply · Systems · Support<br>General services</span>
         </div>
 
@@ -496,6 +395,101 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- AFFILIATIONS -->
+    <section class="section affiliations" id="afiliasi">
+      <div class="container">
+        <div class="section-top reveal">
+          <span class="section-label"><span>03</span>Afiliasi &amp; Brand</span>
+          <span class="section-meta">Jaringan kerja<br>Referensi pengalaman</span>
+        </div>
+
+        <div class="affiliation-head">
+          <h2 class="display reveal">Jaringan yang membentuk <span>pengalaman kami.</span></h2>
+          <p class="reveal delay-3">Dari institusi publik hingga merek industri global — pengalaman kami dibangun melalui kerja yang bisa diperiksa.</p>
+        </div>
+
+        <div class="logo-group">
+          <div class="logo-group-head reveal">
+            <span class="logo-group-letter">A</span>
+            <div>
+              <h3>Afiliasi &amp; institusi</h3>
+              <p>Perusahaan dan institusi yang menjadi bagian dari jaringan kerja PKA.</p>
+            </div>
+          </div>
+
+          <div class="logo-grid logo-grid-affiliates">
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/pertamina.svg" alt="Logo PT Pertamina (Persero)" loading="lazy"></div>
+              <span class="logo-card-name">PT Pertamina (Persero)</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/pertamina-patra-niaga.png" alt="Logo PT Pertamina Patra Niaga" loading="lazy"></div>
+              <span class="logo-card-name">PT Pertamina Patra Niaga</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/pln.svg" alt="Logo PT PLN (Persero)" loading="lazy"></div>
+              <span class="logo-card-name">PT PLN (Persero)</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/solusi-bangun-indonesia.png" alt="Logo PT Solusi Bangun Indonesia Tbk" loading="lazy"></div>
+              <span class="logo-card-name">PT Solusi Bangun Indonesia Tbk</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/pemda-cilacap.svg" alt="Lambang Pemerintah Kabupaten Cilacap" loading="lazy"></div>
+              <span class="logo-card-name">Pemerintah Kabupaten Cilacap</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="logo-group logo-group-brands">
+          <div class="logo-group-head reveal">
+            <span class="logo-group-letter">B</span>
+            <div>
+              <h3>Pengalaman bersama brand</h3>
+              <p>Merek industri dan penyedia teknologi yang pernah menjadi bagian dari pengalaman kerja kami.</p>
+            </div>
+          </div>
+
+          <div class="logo-grid logo-grid-brands">
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/schneider-electric.svg" alt="Logo Schneider Electric" loading="lazy"></div>
+              <span class="logo-card-name">Schneider Electric</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/abb.svg" alt="Logo ABB" loading="lazy"></div>
+              <span class="logo-card-name">ABB</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/demag.svg" alt="Logo Demag" loading="lazy"></div>
+              <span class="logo-card-name">Demag</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/konecranes.svg" alt="Logo Konecranes" loading="lazy"></div>
+              <span class="logo-card-name">Konecranes</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/jembo-cable.png" alt="Logo Jembo Cable" loading="lazy"></div>
+              <span class="logo-card-name">Jembo Cable</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/wilson-taylor.jpg" alt="Logo Wilson Taylor Asia Pacific" loading="lazy"></div>
+              <span class="logo-card-name">Wilson Taylor · Cathodic Protection</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/bartec.svg" alt="Logo Bartec" loading="lazy"></div>
+              <span class="logo-card-name">Bartec</span>
+            </article>
+            <article class="logo-card reveal">
+              <div class="logo-card-visual"><img src="assets/brands/r-stahl.svg" alt="Logo R. Stahl" loading="lazy"></div>
+              <span class="logo-card-name">R. Stahl</span>
+            </article>
+          </div>
+        </div>
+
+        <p class="logo-note reveal">Seluruh logo dan merek dagang adalah milik pemiliknya masing-masing. Ditampilkan sebagai referensi jaringan dan pengalaman kerja.</p>
       </div>
     </section>
 
@@ -731,6 +725,7 @@
           <span>Jelajahi</span>
           <a href="#tentang">Profil</a>
           <a href="#produk">Produk</a>
+          <a href="#afiliasi">Afiliasi</a>
           <a href="#nilai">Nilai</a>
           <a href="#arah">Visi &amp; misi</a>
           <a href="#kontak">Kontak</a>

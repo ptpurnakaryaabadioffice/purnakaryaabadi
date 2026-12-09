@@ -182,7 +182,7 @@ svg { display: block; }
   margin-left: auto;
   display: flex;
   align-items: center;
-  gap: clamp(20px, 2.1vw, 38px);
+  gap: clamp(14px, 1.45vw, 24px);
 }
 .desktop-nav a {
   position: relative;
@@ -1448,6 +1448,109 @@ svg { display: block; }
   color: rgba(255, 255, 255, 0.5);
 }
 
+/* ---------- AFFILIATIONS & BRANDS ---------- */
+.affiliations { background: var(--paper); }
+.affiliation-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.55fr);
+  align-items: end;
+  gap: 36px;
+  margin-bottom: clamp(38px, 5vw, 64px);
+}
+.affiliation-head h2 { max-width: 900px; }
+.affiliation-head p {
+  max-width: 370px;
+  justify-self: end;
+  padding-bottom: 6px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #5d5a53;
+}
+.logo-group {
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+.logo-group + .logo-group { margin-top: clamp(38px, 5vw, 58px); }
+.logo-group-head {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+  margin-bottom: 22px;
+}
+.logo-group-letter {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  background: var(--ink);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: 8px;
+}
+.logo-group-head h3 {
+  margin: 0 0 4px;
+  font-size: clamp(20px, 1.8vw, 26px);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.logo-group-head p {
+  max-width: 650px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #666259;
+}
+.logo-grid {
+  display: grid;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.logo-grid-affiliates { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.logo-grid-brands { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.logo-card {
+  min-height: 178px;
+  padding: 22px 16px 14px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  transition: background 0.25s ease;
+}
+.logo-card:hover { background: #fbfbf8; }
+.logo-card-visual {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo-card-visual img {
+  width: auto;
+  max-width: 100%;
+  max-height: 66px;
+  object-fit: contain;
+}
+.logo-card-name {
+  min-height: 3em;
+  display: flex;
+  align-items: flex-end;
+  font-family: var(--mono);
+  font-size: 7px;
+  line-height: 1.5;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  color: #666259;
+}
+.logo-note {
+  margin-top: 22px;
+  max-width: 850px;
+  font-size: 9px;
+  line-height: 1.65;
+  color: var(--gray);
+}
+
 /* ---------- VALUES ---------- */
 .section-values {
   background: var(--ink);
@@ -2181,6 +2284,11 @@ svg { display: block; }
   .ety-card + .ety-card { padding-left: 0; }
   .ety-card:last-child { border-bottom: 0; }
   .ety-card p { max-width: 600px; }
+  .affiliation-head { grid-template-columns: 1fr; gap: 22px; }
+  .affiliation-head p { justify-self: start; padding-bottom: 0; }
+  .logo-grid-affiliates,
+  .logo-grid-brands { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .logo-card { min-height: 160px; }
   .services-head,
   .values-head,
   .sectors-head,
@@ -2317,6 +2425,10 @@ svg { display: block; }
 
   .sector-grid { grid-template-columns: 1fr; }
   .sector-card { min-height: 205px; padding: 20px; }
+  .logo-card { min-height: 145px; padding: 18px 12px 12px; }
+  .logo-card-visual { height: 62px; }
+  .logo-card-visual img { max-height: 52px; }
+  .logo-card-name { font-size: 6.5px; }
   .sector-icon { margin: 30px 0 14px; }
   .sector-card p { max-width: 280px; }
   .values-head { margin-bottom: 28px; }
