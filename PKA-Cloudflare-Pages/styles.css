@@ -1290,6 +1290,83 @@ svg { display: block; }
 }
 .support-list span:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
 
+/* ---------- PADI UMKM ---------- */
+.padi-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(16px, 2.4vw, 26px);
+  margin-top: clamp(40px, 5vw, 62px);
+  padding: clamp(20px, 2.8vw, 30px);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--red);
+  overflow: hidden;
+}
+.padi-card::after {
+  content: "";
+  position: absolute;
+  right: -54px;
+  bottom: -94px;
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(10, 10, 10, 0.12);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+.padi-mark { position: relative; z-index: 1; width: 64px; height: 64px; }
+.padi-mark svg { width: 100%; height: 100%; }
+.padi-copy { position: relative; z-index: 1; }
+.padi-kicker {
+  display: block;
+  margin-bottom: 5px;
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.padi-copy h3 {
+  margin: 0 0 7px;
+  font-size: clamp(24px, 2.3vw, 33px);
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.padi-copy p {
+  max-width: 520px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #615e57;
+}
+.padi-link {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 13px 18px;
+  background: var(--ink);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 0 100%);
+  transition: background 0.25s ease, transform 0.3s var(--ease);
+}
+.padi-link svg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+.padi-link:hover { background: var(--red); transform: translateY(-2px); }
+
 /* ---------- PROFESSIONAL ASSURANCE ---------- */
 .assurance {
   display: grid;
@@ -1324,6 +1401,21 @@ svg { display: block; }
   font-size: 13px;
   line-height: 1.7;
   color: rgba(255, 255, 255, 0.58);
+}
+.compliance-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 18px;
+}
+.compliance-tags span {
+  padding: 6px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-family: var(--mono);
+  font-size: 6.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
 }
 .assurance-grid {
   display: grid;
@@ -1777,10 +1869,12 @@ svg { display: block; }
 }
 .contact-item a {
   display: inline-block;
-  font-size: clamp(22px, 2vw, 30px);
-  line-height: 1.2;
+  max-width: 100%;
+  font-size: clamp(18px, 1.75vw, 26px);
+  line-height: 1.25;
   font-weight: 600;
   letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
   transition: color 0.25s ease;
 }
 .contact-item a:hover { color: var(--red); }
@@ -2106,6 +2200,8 @@ svg { display: block; }
   .service-tag { display: block; margin-top: 7px; }
   .service-arrow { width: 42px; height: 42px; }
   .support-strip { grid-template-columns: 1fr; gap: 24px; }
+  .padi-card { grid-template-columns: 58px minmax(0, 1fr); }
+  .padi-link { grid-column: 2; justify-self: start; margin-top: 4px; }
   .assurance { grid-template-columns: 1fr; gap: 30px; }
   .assurance-intro { max-width: 600px; }
   .value-row {
@@ -2214,6 +2310,10 @@ svg { display: block; }
   .assurance { padding: 24px 20px; }
   .assurance-grid { grid-template-columns: 1fr; gap: 18px; }
   .assurance-intro h3 { font-size: 28px; }
+  .padi-card { grid-template-columns: 48px minmax(0, 1fr); padding: 20px 18px; gap: 14px; }
+  .padi-mark { width: 48px; height: 48px; }
+  .padi-link { grid-column: 1 / -1; width: 100%; justify-content: space-between; }
+  .compliance-tags span { font-size: 6px; }
 
   .sector-grid { grid-template-columns: 1fr; }
   .sector-card { min-height: 205px; padding: 20px; }

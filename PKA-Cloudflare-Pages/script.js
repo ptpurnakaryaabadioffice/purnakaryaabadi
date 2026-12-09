@@ -220,7 +220,7 @@
       text: "Material, komponen, dan peralatan yang tepat spesifikasi — dikoordinasikan agar tiba saat dibutuhkan, bukan saat sudah terlambat."
     },
     electrical: {
-      kicker: "Sisi 02 — Electrical & instrumentation",
+      kicker: "Sisi 02 — Electrical & instrumentation specialist",
       text: "Panel, distribusi daya, instalasi, dan instrumentasi yang terintegrasi. Bekerja sesuai spesifikasi, aman diperiksa, dan mudah dirawat."
     },
     technical: {
@@ -367,12 +367,12 @@
       if (formStatus) formStatus.textContent = "Membuka aplikasi email…";
 
       window.location.href =
-        "mailto:halo@pka.co.id?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        "mailto:ptpurnakaryaabadi@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 
       window.setTimeout(function () {
         if (formStatus) {
           formStatus.textContent =
-            "Jika aplikasi email tidak terbuka, kirim langsung ke halo@pka.co.id.";
+            "Jika aplikasi email tidak terbuka, kirim langsung ke ptpurnakaryaabadi@gmail.com.";
         }
       }, 1000);
     });
