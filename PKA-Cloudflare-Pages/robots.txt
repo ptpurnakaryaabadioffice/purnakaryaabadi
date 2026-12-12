@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://purnakaryaabadi.pages.dev/sitemap.xml
